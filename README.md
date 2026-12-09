@@ -111,4 +111,4 @@ This project was developed with Claude (Anthropic's AI assistant) as a step-by-s
 ## Links
 
 - Report: [add link]
-- Slides: [(https://docs.google.com/presentation/d/1FWGxKqxctcOrKMEt9GjsK3YNAaNTFQW4itEQ22TxOUg/edit?usp=sharing)]
+- Slides: [(https://canva.link/eutrqc0ws9zcn9z)]
